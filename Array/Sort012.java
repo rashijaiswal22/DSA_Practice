@@ -8,8 +8,10 @@ public class Sort012 {
         while(mid <= right){
             if(arr[mid] ==0){
                 int temp = arr[left]; 
-                arr[left++] = arr[mid];
-                arr[mid++] = temp;
+                arr[left] = arr[mid];
+                arr[mid] = temp;
+                left++;
+                mid++;
             }
             else if(arr[mid] == 1){
                 mid++;
@@ -17,7 +19,8 @@ public class Sort012 {
             else{
                 int temp = arr[mid];
                 arr[mid] = arr[right];
-                arr[right--] = temp;
+                arr[right] = temp;
+                right--;
             }
         }
         

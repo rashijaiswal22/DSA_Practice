@@ -10,7 +10,6 @@ public class MaxSubArray {
         for(int i =1;i < arr.length;i++){
             maxSum = Math.max(maxSum+arr[i], arr[i]);
             ans = Math.max(ans, maxSum);
-
         }
         return ans;
     }

@@ -6,7 +6,7 @@ public class FirstNonRepeatingElement {
     public static int FirNonRep(int arr[]){
         HashMap<Integer,Integer> map = new HashMap<>();
         for(int num : arr){
-            map.put(num,map.getOrDefault(num, 0)+1);
+            map.put(num,map.getOrDefault(num, 0)+1);// map.put(key,val);
         }
          for (int num : arr) {
             if (map.get(num) == 1) {

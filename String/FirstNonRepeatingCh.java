@@ -13,7 +13,7 @@ public class FirstNonRepeatingCh {
         } 
         for(Map.Entry<Character, Integer> e: map.entrySet()){
             if(e.getValue()==1){
-                System.out.println(e.getKey());
+                System.out.println("Ans ="+e.getKey());
                 return;
             }
         }

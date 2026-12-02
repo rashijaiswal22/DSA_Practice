@@ -10,13 +10,13 @@ public class Armstrong {
         int c =0;
         while (t != 0) {
             c++;
-            t = t / 10;            
+            t = t / 10;      // remove last digit       
         }
         int s =0;
         t =n;
 
         while(t !=0){
-            int a = t % 10;
+            int a = t % 10; // give last digit
             t = t / 10;
             s = s+(int)Math.pow(a, c);
         }

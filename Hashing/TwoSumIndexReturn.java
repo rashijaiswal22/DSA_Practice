@@ -9,7 +9,9 @@ public class TwoSumIndexReturn {
             int complement = target - arr[i];
 
             if(map.containsKey(complement)){
-                return new int[]{map.get(complement),i};
+                int in1= map.get(complement); // value/index return of key
+                int in2 = i;
+                return new int[]{in1,in2};
             }
             map.put(arr[i],i);
         }
@@ -29,8 +31,8 @@ public class TwoSumIndexReturn {
         int tar = sc.nextInt();
         int[] a= twoSumIn(arr, tar);
         if(a.length == 2){
-            System.out.println("Indecs are = [ "+ a[0] + " , " +a[1]+ "]");
-            System.out.println("Numbers are = [ "+arr[0] + " and " + arr[a[1]]);
+            System.out.println("Indecs are = ["+ a[0] + " , " +a[1]+ "]");
+            //System.out.println("Numbers are = [ "+arr[0] + " and " + arr[a[1]]);
         }
         else{
             System.out.println("nothing found");
